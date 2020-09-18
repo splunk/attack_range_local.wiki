@@ -1,5 +1,7 @@
-This will build a range automatically in Ubuntu 18.04.
+This will build a range automatically in Ubuntu 18.04. 
 
+1. with your favorite editor open `deploy_attack_range.sh`
+2. Copy the following code into it and save it:  
 ```
 #!/bin/bash
 sudo apt-get update
@@ -14,3 +16,5 @@ virtualenv -p python3 venv
 source venv/bin/activate
 pip install -r requirements.txt
 ```
+3. `chmod +x deploy_attack_range.sh`
+4. execute the script `./deploy_attack_range.sh`
