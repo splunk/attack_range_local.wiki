@@ -18,3 +18,7 @@ pip install -r requirements.txt
 ```
 3. `chmod +x deploy_attack_range.sh`
 4. execute the script `./deploy_attack_range.sh`
+
+### Notes
+
+* linux endpoints like [Splunk](https://github.com/splunk/attack_range_local/blob/develop/vagrant/splunk_server/Vagrantfile#L3) can be logged into by using the default [vagrant credentials](https://www.vagrantup.com/docs/boxes/base.html#quot-vagrant-quot-user): username `vagrant` password `vagrant`. Alternatively the `vagrant ssh` [command](https://www.vagrantup.com/docs/cli/ssh.html) can be used.
