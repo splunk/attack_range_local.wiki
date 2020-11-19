@@ -12,7 +12,6 @@ git clone https://github.com/splunk/attack_range_local && cd attack_range_local
 virtualenv -p python3 venv
 source venv/bin/activate
 pip install -r requirements.txt
-ansible-galaxy collection install community.general
 ```
 3. `chmod +x deploy_attack_range.sh`
 4. execute the script `./deploy_attack_range.sh`
