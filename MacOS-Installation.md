@@ -4,8 +4,8 @@
 3. Install additional ansible module `ansible-galaxy collection install community.windows`
 
 ### Vagrant configuration
-1. `brew cask install virtualbox` if you don't already have virtual box installed on OSX, otherwise see their [installation instructions](https://www.virtualbox.org/wiki/Downloads).
-2. `brew cask install vagrant` install Vagrant CLI on OSX, otherwise see: [guide](https://www.vagrantup.com/downloads.html)
+1. `brew install --cask virtualbox` if you don't already have virtual box installed on OSX, otherwise see their [installation instructions](https://www.virtualbox.org/wiki/Downloads).
+2. `brew install --cask vagrant` install Vagrant CLI on OSX, otherwise see: [guide](https://www.vagrantup.com/downloads.html)
 3. Change splunk_admin_password and win_password in [attack_range_local.conf](https://github.com/splunk/attack_range_local/blob/develop/attack_range_local.conf)
 
 ### Notes
